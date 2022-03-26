@@ -20,6 +20,8 @@
 [![chocolate-pie-recipe.png](https://i.postimg.cc/8CjzbX9N/chocolate-pie-recipe.png)](https://postimg.cc/Y4B7rRts)
 ## Cooked Egg
 [![cooked-egg-recipe.png](https://i.postimg.cc/s2r9bSPB/cooked-egg-recipe.png)](https://postimg.cc/yDLZZDbB)
+## Gelatin
+[![gelatin-recipe.png](https://i.postimg.cc/vmSfLHLB/gelatin-recipe.png)](https://postimg.cc/3ymk3hq5)
 ## Gelatin Dessert
 [![gelatin-dessert-recipe.gif](https://i.postimg.cc/9Fw74mHp/gelatin-dessert-recipe.gif)](https://postimg.cc/7fD6dy6G)
 ## Sushi
